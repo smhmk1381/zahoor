@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Zahra</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background: linear-gradient(140deg, #ff9ed6, #ffd6ec, #ffc2e6);
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+            overflow: hidden;
+            touch-action: manipulation;
+        }
+
+        /* Watermark ZAHRA */
+        .watermark {
+            position: fixed;
+            font-size: 80px;
+            font-weight: bold;
+            color: white;
+            opacity: 0.04;
+            pointer-events: none;
+            z-index: 0;
+            user-select: none;
+        }
+
+        /* Stars */
+        .star {
+            position: fixed;
+            color: white;
+            font-size: 10px;
+            animation: twinkle 2s infinite alternate;
+            pointer-events: none;
+        }
+        @keyframes twinkle { from { opacity: .2; transform: scale(.7) } to { opacity: 1; transform: scale(1.2) } }
+
+        /* Container */
+        .container {
+            max-width: 85%;
+            padding: 20px;
+            z-index: 2;
+        }
+
+        /* Glowing Name */
+        .name {
+            font-size: 48px;
+            font-weight: 800;
+            margin: 15px 0;
+            animation: glow 2s infinite alternate;
+            letter-spacing: 2px;
+        }
+        @keyframes glow {
+            from { text-shadow: 0 0 10px #fff, 0 0 20px #ff7ac3; }
+            to { text-shadow: 0 0 25px #fff, 0 0 45px #ff4fa3, 0 0 70px #ff4fa3; }
+        }
+
+        /* Cake */
+        .cake { font-size: 70px; margin-top: 10px; }
+        .candle { font-size: 22px; cursor: pointer; animation: flicker .2s infinite alternate; display: inline-block; }
+        @keyframes flicker { from { transform: translateY(0) } to { transform: translateY(-3px) } }
+
+        /* Button */
+        button {
+            margin-top: 25px;
+            background: white;
+            color: #ff4fa3;
+            border: none;
+            padding: 16px 35px;
+            font-size: 18px;
+            font-weight: 600;
+            border-radius: 30px;
+            cursor: pointer;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+            transition: transform 0.2s;
+        }
+        button:active { transform: scale(0.95); }
+
+        /* Beautiful Glassmorphism Message Box */
+        .message {
+            display: none;
+            margin-top: 25px;
+            padding: 30px;
+            border-radius: 25px;
+            line-height: 1.7;
+            animation: fadeIn 1s ease;
+            max-height: 50vh;
+            overflow-y: auto;
+            
+            /* Glass Effect */
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(15px);
+            -webkit-backdrop-filter: blur(15px);
+            border: 2px dashed #ff9ed6;
+            
+            color: #555;
+            box-shadow: 0 10px 40px rgba(255, 100, 150, 0.2);
+            text-align: center;
+        }
+        .message h3 { color: #ff4fa3; font-size: 24px; margin-top: 0; }
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(20px) } to { opacity: 1; transform: translateY(0) } }
+
+        /* Hearts & Confetti */
+        .heart { position: fixed; font-size: 20px; animation: floatUp 3s linear forwards; pointer-events: none; }
+        @keyframes floatUp { to { transform: translateY(-200px); opacity: 0; } }
+        .balloon { position: fixed; bottom: -80px; font-size: 30px; animation: balloonUp linear forwards; pointer-events: none; }
+        @keyframes balloonUp { to { transform: translateY(-130vh) } }
+        .confetti { position: fixed; width: 8px; height: 8px; top: -10px; animation: fall linear forwards; pointer-events: none; }
+        @keyframes fall { to { transform: translateY(110vh) rotate(360deg) } }
+    </style>
+</head>
+<body onclick="createHearts(event)">
+
+    <div class="container">
+        <div style="font-size:40px">🎉🎈</div>
+        <h1>Happy Birthday</h1>
+        <div class="name">ZAHRA</div>
+        
+        <div class="cake">
+            🎂
+            <div class="candle" id="candle" onclick="blowCandle(event)">🕯️</div>
+        </div>
+
+        <p style="margin-top:20px; font-weight: 500;">Today the world celebrates you ✨</p>
+        
+        <button onclick="openMessage()">Open Your Birthday Message</button>
+
+        <div class="message" id="message">
+            <h3>For Zahra</h3>
+            <p>
+                Happy Birthday Zahra!<br><br>
+                Today is special because it's the day someone wonderful came into the world.<br>
+                Your smile makes the world brighter, and your presence makes moments feel warmer.<br><br>
+                I hope today brings you happiness, beautiful surprises, and memories that stay with you forever.<br>
+                You deserve a year full of amazing moments.
+            </p>
+            <p style="font-style: italic; color: #888;">
+                <!-- EDIT THIS MESSAGE START -->
+                24th June is my special day and night which I can never forget no matter what. This id the day you brought hope and happiness to many people by coming to this world and my world colorful. I never forget how I felt the first time I saw you in childhood, you started to be the meaning of beauty and cuteness in my mind.
+This is the first time I’m making a website, and I hope it was a good surprise for you for this special night, and you liked it🤭.
+It’s the 9th night so I didn’t added music but I really wanted to add Majid music😔.
+I hope you get what you trying for in your life habibty and your dreams come true and get new crazy adventures in your 21 and grow up more. i pray the bests happens to you.
+This year your birthday is in close to Imam Husain martyrdom and inshalah you always stay in his path and keep your faith in him.
+I can’t express how much I love you with simple words and just a note because it never fits, I guess this world has no ability to show you how much love i have for you in my heart
+You are my everything my Zahoor and I’m on your side no matter how difficult it becomes and I will spare no effort for the diamond of my life, which is you and I will mine the biggest mounts for the most worthy girl I ever seen💎.
+I hope 21 brings you peace and happiness and cuteness and faith and wealth and health and love and discipline and hope and good memories and Allah’s blessings and everything good in the world and everything evil like depression and being bored and anxious and sick goes away from you.
+From the deepest and purest part of my heart to the most gorgeous and beautiful angel, I LOVE YOU MORE THAN YOU IMAGINE ❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️
+2️⃣1️⃣❤️🎂HAPPY BIRTHDAY TO YOU AZIZAM🎂❤️2️⃣1️⃣
+FROM Hadi
+
+                <!-- EDIT THIS MESSAGE END -->
+            </p>
+        </div>
+    </div>
+
+    <script>
+        // Watermarks
+        for(let i=0; i<6; i++) {
+            let w = document.createElement("div");
+            w.className = "watermark";
+            w.innerText = "ZAHRA";
+            w.style.left = Math.random()*80 + "vw";
+            w.style.top = Math.random()*80 + "vh";
+            w.style.transform = "rotate(" + (Math.random()*60-30) + "deg)";
+            document.body.appendChild(w);
+        }
+
+        // Stars
+        for(let i=0; i<50; i++) {
+            let s = document.createElement("div");
+            s.className = "star";
+            s.innerHTML = "✦";
+            s.style.left = Math.random()*100 + "vw";
+            s.style.top = Math.random()*100 + "vh";
+            s.style.animationDuration = (1+Math.random()*3) + "s";
+            document.body.appendChild(s);
+        }
+
+        // Hearts on tap
+        function createHearts(e) {
+            for(let i=0; i<4; i++) {
+                const h = document.createElement("div");
+                h.className = "heart";
+                h.innerHTML = "❤️";
+                h.style.left = (e.clientX + (Math.random()*40-20)) + "px";
+                h.style.top = (e.clientY) + "px";
+                document.body.appendChild(h);
+                setTimeout(()=>h.remove(), 3000);
+            }
+        }
+
+        // Balloons
+        function createBalloon() {
+            const b = document.createElement("div");
+            b.className = "balloon";
+            b.innerHTML = "🎈";
+            b.style.left = Math.random()*90 + "vw";
+            b.style.animationDuration = (6+Math.random()*5) + "s";
+            document.body.appendChild(b);
+            setTimeout(()=>b.remove(), 11000);
+        }
+        setInterval(createBalloon, 2000);
+
+        // Open Message & Confetti
+        function openMessage() {
+            document.getElementById("message").style.display = "block";
+            for(let i=0; i<50; i++) {
+                const c = document.createElement("div");
+                c.className = "confetti";
+                c.style.left = Math.random()*100 + "vw";
+                c.style.background = ["#ff4fa3","#ffd166","#06d6a0","#118ab2","#ef476f"][Math.floor(Math.random()*5)];
+                c.style.animationDuration = (2+Math.random()*3) + "s";
+                document.body.appendChild(c);
+                setTimeout(()=>c.remove(), 5000);
+            }
+        }
+
+        // Blow Candle
+        function blowCandle(e) {
+            e.stopPropagation();
+            let candle = document.getElementById("candle");
+            candle.innerHTML = "💨";
+            candle.style.animation = "none";
+        }
+    </script>
+</body>
+</html>
